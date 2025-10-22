@@ -1,0 +1,39 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: wheat;
+    text-align: center;
+}
+
+#container {
+    padding: 40px;
+    margin: 30px;
+    text-align: center;
+    border: 3px black solid;
+    border-radius: 0  29px;
+    display: inline-block;
+    background-color:bisque;
+}
+
+.label {
+    font-size: 20px;
+}
+
+#btn{
+    padding:10px;
+    background-color: brown;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#btn:hover {
+    background-color:rgb(220, 110, 110);
+    transition: background-color 0.3s;
+}
